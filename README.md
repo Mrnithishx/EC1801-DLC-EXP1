@@ -20,7 +20,6 @@ exp1_boolean_min_tb.v	Verilog testbench
 exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 ## Verilog Program
-    //gedit fun.v
 module fun (
 input wire A, 
 input wire B, 
@@ -30,9 +29,7 @@ assign F = (~A) | B ;    // F = A' + B
 endmodule
 
 
-
 ## TestBench Program
-// gedit tb.v
 module tb;
     reg A, B;
     wire F;
@@ -68,7 +65,7 @@ endmodule
 
 
     
-## Truth Table
+## Truth
  
 <img width="795" height="311" alt="image" src="https://github.com/user-attachments/assets/dd4ba5b9-016b-4ae5-a693-f309c60c4c0e" />
 
@@ -120,7 +117,7 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
-<img width="833" height="209" alt="Screenshot 2026-10-22 095525" src="https://github.com/user-attachments/assets/91167b99-d8fc-4076-87c1-0d59cd4212aa" />
+![image alt](https://github.com/eniyapriyan12-sys/EC1801-DLC-EXP1/blob/c8fc65d189d6d3d478e1f30daf8b2b6d991f96e5/Screenshot%202026-11-02%20111706.png)
 
 
 
@@ -143,4 +140,3 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 Result
 Thus, the Boolean function was minimized, implemented using Verilog HDL, successfully simulated using Synopsys VCS, and verified using Synopsys DVE.
-
